@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/kubet/kubet-mono/releases/latest">Download</a> ·
   <a href="https://dropthetable.com/kubet-mono">Specimen</a> ·
-  <a href="LICENSE.md">License</a>
+  <a href="OFL.txt">License (OFL 1.1)</a>
 </p>
 
 ## Install
@@ -35,8 +35,10 @@ Windows: download the TTF, right-click, Install.
 ```ini
 # Ghostty
 font-family = Kubet Mono
-font-feature = ss01   # zero with a vertical bar
-font-feature = ss02   # l with slabs on both sides
+# zero with a vertical bar
+font-feature = ss01
+# l with slabs on both sides
+font-feature = ss02
 ```
 
 <picture>
@@ -77,24 +79,22 @@ Average rank over ten legibility measures against 16 monospaces, FreeType at 9�
 | Advance | 600 of 1000 units, fixed |
 | Cap height · x-height | 700 · 524 |
 | Line height | 1.332 em |
-| Features | `ss01` vertical-bar zero, `ss02` slab l, `locl` Serbian and Macedonian forms |
+| Features | `ss01` vertical-bar zero, `ss02` slab l, `locl` Serbian upright б (Macedonian keeps the default) |
 | Coverage | Latin-1, Latin Extended-A, Cyrillic U+0400–045F, box drawing, block elements, braille, Powerline |
 | Languages | 271 by [hyperglot](https://github.com/rosettatype/hyperglot) (base characters) |
 
 | File | SHA-256 |
 | --- | --- |
-| `fonts/ttf/KubetMono-Regular.ttf` | `d6376576da5f130670757ac345eda2b7a46121614e21636e6b3703c22f3c4ce7` |
-| `fonts/otf/KubetMono-Regular.otf` | `34caf0bdafd3ec3babc2e70cc42f5990979d3729d221e7995840098fda461349` |
-| `fonts/web/KubetMono-Regular.woff2` | `c031b6ccb0a5215a770e947d6c66bf106849182c5a491c53088a972ad098a7d9` |
+| `fonts/ttf/KubetMono-Regular.ttf` | `767c145a9e2eddbc95a279acb5f9d899f4c576f605f478b92ff244f20bd997c2` |
+| `fonts/otf/KubetMono-Regular.otf` | `61257ebbb6ca3322306a0028f89ac74175811d8f434b52213ecfe6e8ce85436a` |
+| `fonts/web/KubetMono-Regular.woff2` | `b730b3b04f627ac3acfbb5008f2e567a4a704eeb3bc4fb9e9325b0db0e147919` |
 
 </details>
 
 ## License
 
-[Kubet Mono License 1.2](LICENSE.md)
+[SIL Open Font License 1.1](OFL.txt). Use it, ship it in your apps, sites and packages, and modify it. Don't sell the font by itself, keep the license with it, and keep modified versions under the OFL.
 
-- Free on your own devices, for any purpose.
-- Shipping it in anything (web font, app, package, theme, mirror) needs written approval first. It is free: mail the project to vukasin@dropthetable.com.
-- No selling, no training outline models on it. Derivatives are renamed.
+Kubet Mono was measured against open fonts while it was made. [FONTLOG.txt](FONTLOG.txt) credits them and explains why that makes the OFL the right license. Until November 2026 it was under its own license (KML-1.2); every release, earlier ones included, is now under the OFL.
 
 © 2026 Vukašin Kubet · [drop.table](https://dropthetable.com)

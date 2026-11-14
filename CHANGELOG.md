@@ -1,8 +1,13 @@
 # Changelog
 
+## License · 2026-11-14
+
+- Kubet Mono is now under the SIL Open Font License 1.1 (OFL.txt), every release included; it was under KML-1.2. FONTLOG.txt credits the fonts it was measured against and says why.
+- The copyright, license and license URL name records changed with it. Glyphs, metrics, features and the version number did not.
+
 ## 0.002 · 2026-10-28
 
-- Cyrillic U+0400–045F, 96 letters: Serbian and Macedonian with `locl` forms, Russian, Belarusian, Bulgarian, Ukrainian except Ґ ґ.
+- Cyrillic U+0400–045F, 96 letters: Serbian with a `locl` upright б, Macedonian (default forms), Russian, Belarusian, Bulgarian, Ukrainian except Ґ ґ.
 - 927 glyphs, 879 codepoints (from 828 · 783).
 - `ss02`: an l with slabs on both sides. `ss01` is now the vertical-bar zero; the default zero has a diagonal marker.
 - Line metrics: the baseline sits nine units lower at the same 1332-unit pitch (1093 / −239), so no accent or descender clips at 9–24 px.

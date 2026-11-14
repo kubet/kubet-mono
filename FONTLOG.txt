@@ -1,0 +1,80 @@
+FONTLOG for Kubet Mono
+======================
+
+This file records how Kubet Mono was made, its license and its changes.
+It is distributed with the font, as the SIL Open Font License recommends.
+
+
+Basic font information
+----------------------
+
+Kubet Mono is a monospaced coding font by Vukasin Kubet. Every glyph is
+drawn by a Python program, most of them written by an AI coding agent
+working in a loop, with research and reviewing agents alongside it. No
+outline, point or coordinate was copied from another font.
+
+
+License
+-------
+
+Kubet Mono is licensed under the SIL Open Font License, Version 1.1
+(OFL.txt). Until November 2026 it was released under its author's own
+license, KML-1.2. From then on every release, earlier ones included, is
+available under the OFL.
+
+Why the OFL: the agents used fonts released under the OFL while making
+Kubet Mono (see Acknowledgements). The OFL FAQ (item 1.25) says a font
+whose input or training data contains any source file from an OFL font
+project should be considered a derivative work, and derivatives of OFL
+fonts are released under the OFL.
+
+
+Acknowledgements
+----------------
+
+Reference fonts were used in four ways. No outline was imported.
+
+1. Overlap checks: Kubet Mono and each reference were rendered at a
+   common x-height, and each Kubet glyph's overlap with the same glyph in
+   each reference was measured, to flag anything too close to an
+   existing design.
+2. Measured targets: proportions such as ink width, stroke weight,
+   apertures and angles were measured across the references, and Kubet's
+   values were moved into their median or middle range.
+3. A visual judge: an AI reviewer scored rendered images, with Kubet's
+   glyphs overlaid on four of the OFL fonts below.
+4. Source reading: research agents read source files from OFL font
+   projects, mostly Iosevka's glyph-construction code and parameter
+   files, and summarised construction practice and a few values as
+   evidence for design choices.
+
+Reference fonts under the SIL Open Font License, with their notices:
+
+- JetBrains Mono: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+- Fira Code: Copyright (c) 2014, The Fira Code Project Authors (https://github.com/tonsky/FiraCode)
+- Inconsolata: Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata) (the 2006 release used here is under OFL 1.0)
+- Noto Mono: Copyright 2018 The Noto Project Authors (github.com/googlei18n/noto-fonts)
+- Cascadia Code: Copyright (c) 2019 - Present, Microsoft Corporation, with Reserved Font Name Cascadia Code.
+- Liberation Mono: Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine. Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation.
+- IBM Plex Mono: Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+- Source Code Pro: © 2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+- Commit Mono: Copyright (c) 2023 Eigil Nikolajsen (https://github.com/eigilnikolajsen/commit-mono)
+- Iosevka: Copyright (c) 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net)
+- Ioskeley Mono: Copyright (c) 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net) Copyright (c) 2025, Ahmed Hatem (https://github.com/ahatem)
+- Monaspace Neon: Copyright (c) 2023, GitHub https://github.com/githubnext/monaspace with Reserved Font Name "Monaspace", including subfamilies: "Argon", "Neon", "Xenon", "Radon", and "Krypton"
+
+Also measured, under other open licenses: DejaVu Sans Mono (Bitstream
+Vera license), Hack (MIT and Bitstream Vera license) and Go Mono
+(BSD-3-Clause). One commercial font was used under its license.
+
+
+ChangeLog
+---------
+
+November 2026
+- License changed to the SIL Open Font License 1.1. The copyright,
+  license and license URL name records in the font files changed with
+  it. Glyphs, metrics, features and the version number did not.
+- Added OFL.txt and this FONTLOG; removed LICENSE.md (KML-1.2).
+
+0.002 (2026-10-28) and 0.001 (2026-10-26): see CHANGELOG.md.
