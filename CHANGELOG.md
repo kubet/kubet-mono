@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `i` and `j`: the stem and its flag serif rise to the x-height (524). The stem stopped at 426, and at 448 in the narrow forms inside `ĳ ǈ ǉ ǋ ǌ`. 23 glyphs change: `i j ı`, `ì í î ï ĩ ī ĭ į ĵ`, Cyrillic `і ї ј`, the five digraphs, and the unencoded dotless forms. Dots, accents, mark anchors, advances, features and the version number did not.
+
 ## License · 2026-11-14
 
 - Kubet Mono is now under the SIL Open Font License 1.1 (OFL.txt), every release included; it was under KML-1.2. FONTLOG.txt credits the fonts it was measured against and says why.
