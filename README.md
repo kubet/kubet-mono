@@ -85,9 +85,9 @@ Average rank over ten legibility measures against 16 monospaces, FreeType at 9â€
 
 | File | SHA-256 |
 | --- | --- |
-| `fonts/ttf/KubetMono-Regular.ttf` | `767c145a9e2eddbc95a279acb5f9d899f4c576f605f478b92ff244f20bd997c2` |
-| `fonts/otf/KubetMono-Regular.otf` | `61257ebbb6ca3322306a0028f89ac74175811d8f434b52213ecfe6e8ce85436a` |
-| `fonts/web/KubetMono-Regular.woff2` | `b730b3b04f627ac3acfbb5008f2e567a4a704eeb3bc4fb9e9325b0db0e147919` |
+| `fonts/ttf/KubetMono-Regular.ttf` | `f7ed150ee585e6158db302a5053b6ffa06a23c17796df3e9b23b53d39fdedf0f` |
+| `fonts/otf/KubetMono-Regular.otf` | `aa7c4f0f09a61b2284bbcf0203e41337600fc8d068f3be3d8ce7ec60196d3abf` |
+| `fonts/web/KubetMono-Regular.woff2` | `5d4f4c944b53430c247b6162d85e7f6e82d415ca882f3fe7ea3a275ab5ded36c` |
 
 </details>
 
